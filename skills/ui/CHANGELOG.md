@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4 (2026-12-29)
+- Showcase: rules for image cropping, hero image size and headline length.
+
 ## v1.3 (2026-12-29)
 - Added image-led showcase pattern.
 

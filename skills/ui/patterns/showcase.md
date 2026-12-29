@@ -14,6 +14,15 @@ For landing pages, heroes, lookbooks, collections and featured products. Not for
 - Move everything else down or reveal it on request.
 - Labels on an image: two at most, each pointing at something real.
 
+## Images
+- Never crop logos or images containing text. Show them whole, or leave them out of the hero.
+- Give each frame a shape close to its photo. No tall narrow slices of wide pictures.
+- Set the focal position for each photo and check the subject at every width.
+- One image is clearly the largest. A row of equal columns has no hero.
+
+## Headline
+- One headline in one style, three lines at most on desktop. A second statement becomes the short supporting line.
+
 ## Mobile
 - Stack: image first, then name, then actions. Recompose; don't shrink the desktop layout.
 
