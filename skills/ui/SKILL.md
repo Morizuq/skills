@@ -35,6 +35,7 @@ Where a style conflicts with a core rule, the core rule wins. The user's request
 - Never rely on colour alone to show state. Current, completed and upcoming must look different.
 - Plain labels that say what happens. No filler or marketing copy in the interface.
 - Clean user-entered text for display (e.g. strip stray `*` from product titles) without altering stored data.
+- Items at the same level share one colour, icon size and weight. Only the active item differs.
 
 ## Colour
 In every style: two quiet colours carry the layout (background and text), and one loud colour marks what matters. Status colours are used only for status.
