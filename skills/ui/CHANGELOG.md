@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.6 (2026-12-30)
+- Added editorial colour style and the two-quiet-one-loud rule.
+
 ## v1.5 (2026-12-29)
 - Added illustration pattern and mobile navigation rule.
 

@@ -14,7 +14,7 @@ Visuals, layout, interface copy and interaction states only. Don't change data f
 3. Else keep the project's existing look and apply only the core rules.
 4. New project: `styles/calm.md`. Don't ask.
 
-Styles: `styles/calm.md`, `styles/futuristic.md`.
+Styles: `styles/calm.md`, `styles/futuristic.md`, `styles/editorial.md`.
 Where a style conflicts with a core rule, the core rule wins. The user's request wins over both.
 
 ## Then load
@@ -35,6 +35,9 @@ Where a style conflicts with a core rule, the core rule wins. The user's request
 - Never rely on colour alone to show state. Current, completed and upcoming must look different.
 - Plain labels that say what happens. No filler or marketing copy in the interface.
 - Clean user-entered text for display (e.g. strip stray `*` from product titles) without altering stored data.
+
+## Colour
+In every style: two quiet colours carry the layout (background and text), and one loud colour marks what matters. Status colours are used only for status.
 
 ## Composition
 Apply to every view, in every style.
