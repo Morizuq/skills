@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.5 (2026-12-29)
+- Added illustration pattern and mobile navigation rule.
+
 ## v1.4 (2026-12-29)
 - Showcase: rules for image cropping, hero image size and headline length.
 

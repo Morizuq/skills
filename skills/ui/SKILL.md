@@ -22,6 +22,7 @@ Where a style conflicts with a core rule, the core rule wins. The user's request
 - Mobile app (Flutter, React Native, Android): `platforms/mobile.md`
 - Filtering, search or catalogue browsing: `patterns/filtering.md`
 - Landing page, hero, lookbook or featured product: `patterns/showcase.md`
+- Illustration, hero graphic or empty-state art: `patterns/illustration.md`
 
 ## Core rules
 - Simple and functional first. Every element helps the person read or act.

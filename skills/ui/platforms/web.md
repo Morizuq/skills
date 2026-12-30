@@ -7,3 +7,4 @@
 - Visible keyboard focus. Respect prefers-reduced-motion.
 - Set image dimensions or aspect ratio so layout doesn't jump.
 - Don't add a UI library without asking.
+- Collapse navigation into a menu before items crowd. Keep the logo and primary account action visible.
