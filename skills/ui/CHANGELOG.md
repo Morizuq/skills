@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.7 (2027-01-01)
+- Added editor pattern. Redesign requests now apply calm. Same-level consistency rule.
+
 ## v1.6 (2026-12-30)
 - Added editorial colour style and the two-quiet-one-loud rule.
 

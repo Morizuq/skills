@@ -11,13 +11,15 @@ Visuals, layout, interface copy and interaction states only. Don't change data f
 ## Choose a style (exactly one)
 1. Use the style the user names.
 2. Else use the one set in the project's AGENTS.md.
-3. Else keep the project's existing look and apply only the core rules.
+3. If asked to redesign, polish, "unslop" or make it premium: `styles/calm.md`, in the project's light or dark theme, keeping its brand accent.
 4. New project: `styles/calm.md`. Don't ask.
+5. Otherwise (small changes) keep the existing look and apply the core rules.
 
 Styles: `styles/calm.md`, `styles/futuristic.md`, `styles/editorial.md`.
 Where a style conflicts with a core rule, the core rule wins. The user's request wins over both.
 
 ## Then load
+- Canvas app, design tool or editor: `patterns/editor.md`
 - Web project: `platforms/web.md`
 - Mobile app (Flutter, React Native, Android): `platforms/mobile.md`
 - Filtering, search or catalogue browsing: `patterns/filtering.md`
@@ -28,6 +30,7 @@ Where a style conflicts with a core rule, the core rule wins. The user's request
 - Simple and functional first. Every element helps the person read or act.
 - Build hierarchy with type size, weight and spacing before adding containers.
 - One primary action per view.
+- Items at the same level share one colour, icon size and weight. Only the active item differs.
 - No heavy bold borders. No card inside a card, no box inside a pill.
 - No divider lines between navigation groups.
 - Readable by older and less technical users: body text at least 16px, secondary text at least 14px with 4.5:1 contrast.
@@ -35,7 +38,6 @@ Where a style conflicts with a core rule, the core rule wins. The user's request
 - Never rely on colour alone to show state. Current, completed and upcoming must look different.
 - Plain labels that say what happens. No filler or marketing copy in the interface.
 - Clean user-entered text for display (e.g. strip stray `*` from product titles) without altering stored data.
-- Items at the same level share one colour, icon size and weight. Only the active item differs.
 
 ## Colour
 In every style: two quiet colours carry the layout (background and text), and one loud colour marks what matters. Status colours are used only for status.
@@ -56,6 +58,7 @@ Apply to every view, in every style.
 Cover every state the screen can reach: default, hover, focus, pressed, selected, disabled, loading, empty, error, success.
 
 ## Before you finish
+- State the style used and the skill files read.
 - Look at the screen at 360 wide and at the largest size it targets. If you can't render it, say so.
 - Check: text centred in badges and buttons, nothing clipped or overlapping, long names and large amounts still fit.
 - Confirm no behaviour changed.
